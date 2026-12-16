@@ -1,5 +1,5 @@
-tarih: 2026-12-15 12:43 UTC
-runner: runnervm5g69j / 52.165.59.147
+tarih: 2026-12-16 06:36 UTC
+runner: runnervm5g69j / 135.119.111.88
 HTTP 451  https://fapi.binance.com/fapi/v1/premiumIndex
 {
   "code": 0,

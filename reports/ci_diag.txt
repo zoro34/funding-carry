@@ -1,15 +1,9 @@
-tarih: 2026-12-18 09:42 UTC
-runner: runnervmee2he / 20.169.102.11
-HTTP 451  https://fapi.binance.com/fapi/v1/premiumIndex
-{
-  "code": 0,
-  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received t
-HTTP 451  https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=2
-{
-  "code": 0,
-  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received t
-HTTP 451  https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=2
-{
-  "code": 0,
-  "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received t
+tarih: 2026-12-18 16:17 UTC
+runner: runnervmee2he / 20.220.125.205
+HTTP 200  https://fapi.binance.com/fapi/v1/premiumIndex
+[{"symbol":"SUSDT","markPrice":"0.02561000","indexPrice":"0.02567037","estimatedSettlePrice":"0.02557640","lastFundingRate":"-0.00009928","interestRate":"0.00010000","nextFundingTime":1797624000000,"t
+HTTP 200  https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=5m&limit=2
+[[1797610200000,"45137.90","45272.30","45092.80","45154.50","922.807",1797610499999,"41690325.05750",28738,"478.169","21603783.58180","0"],[1797610500000,"45154.50","45324.80","45135.60","45283.60","7
+HTTP 200  https://fapi.binance.com/fapi/v1/fundingRate?symbol=BTCUSDT&limit=2
+[{"symbol":"BTCUSDT","fundingTime":1797580800000,"fundingRate":"-0.00001472","markPrice":"44810.50494928","rateType":"Regular"},{"symbol":"BTCUSDT","fundingTime":1797609600002,"fundingRate":"0.0000607
 python: Python 3.12.16

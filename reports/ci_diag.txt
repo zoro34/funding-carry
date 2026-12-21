@@ -1,5 +1,5 @@
-tarih: 2026-12-21 02:12 UTC
-runner: runnervmee2he / 172.203.172.129
+tarih: 2026-12-21 09:00 UTC
+runner: runnervmee2he / 48.217.53.90
 HTTP 451  https://fapi.binance.com/fapi/v1/premiumIndex
 {
   "code": 0,

@@ -1,5 +1,5 @@
-tarih: 2027-01-01 17:30 UTC
-runner: ip-10-0-137-71 / 3.42.157.91
+tarih: 2027-01-01 23:45 UTC
+runner: runnervmtxfie / 74.249.15.71
 HTTP 451  https://fapi.binance.com/fapi/v1/premiumIndex
 {
   "code": 0,
